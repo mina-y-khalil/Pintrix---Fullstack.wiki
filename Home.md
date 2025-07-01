@@ -25,4 +25,4 @@ List of user stories for each feature and their respective acceptance criteria
 
 ## [Redux State Shape](Redux-State-Shape)
 
-## [Kanban / Scrum Board](Kanban-Scrum-Board)
+## [Kanban / Scrum Board](https://github.com/users/mina-y-khalil/projects/2)
