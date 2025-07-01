@@ -1,3 +1,5 @@
+The Redux state in this Pinterest clone is organized to efficiently manage user data, boards, pins, and UI interactions. The state is normalized to improve scalability, reduce redundancy, and simplify data retrieval and updates.
+
 <pre>  
 {
    users: {
