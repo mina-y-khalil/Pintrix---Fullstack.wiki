@@ -25,5 +25,6 @@ Routes that return an HTML page that the user can interact with
 ## [Wire Frames](Wire-Frames)
 
 ## [Redux State Shape](Redux-State-Shape)
+The Redux state shape defines the structure of Pintrix's data in a single, centralized store.
 
 ## [Kanban / Scrum Board](https://github.com/users/mina-y-khalil/projects/2)
