@@ -23,8 +23,10 @@ List of user stories for each feature and their respective acceptance criteria
 Routes that return an HTML page that the user can interact with
 
 ## [Wire Frames](Wire-Frames)
+Visual layout that outlines the basic structure and elements of the Pintrix site
 
 ## [Redux State Shape](Redux-State-Shape)
 The Redux state shape defines the structure of Pintrix's data in a single, centralized store.
 
 ## [Kanban / Scrum Board](https://github.com/users/mina-y-khalil/projects/2)
+Visual organizational board listing tasks into columns representing different stages of a workflow
