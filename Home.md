@@ -1,16 +1,16 @@
 # Home
 
 
-Welcome to the *[Your Project Name]* Wiki
+Welcome to the Pintrix Wiki!
 
 These documents are associated with our  [Pintrix](https://Pintrix.com) web site
 
-[Your Project Name], a [Pinterest](https://pinterest.com) clone, is a social media application that allows users to publicly share visual stories pertaining to all things [YourTheme] that can be viewed, liked, and commented on by other users, as well as pinned by the user.
+Pintrix, a [Pinterest](https://pinterest.com) clone, is a social media application that allows users to publicly share visual stories pertaining to all things [YourTheme] that can be viewed, liked, and commented on by other users, as well as pinned by the user.
 
 ## [Feature List](Feature-List)
 List of features needed for the minimum viable product, MVP
 
-## [Database Schema](DB-Schema)
+## [Database Schema](Database-Schema)
 Schema of the PostgreSQL database
 
 ## [Backend API Routes](Backend-API-Routes)
