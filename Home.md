@@ -5,7 +5,7 @@ Welcome to the Pintrix Wiki!
 
 These documents are associated with our  [Pintrix](https://Pintrix.com) web site
 
-Pintrix, a [Pinterest](https://pinterest.com) clone, is a social media application that allows users to publicly share visual stories pertaining to all things [YourTheme] that can be viewed, liked, and commented on by other users, as well as pinned by the user.
+Pintrix, a [Pinterest](https://pinterest.com) clone, is a social media application that allows users to publicly share images pertaining to all sorts of themes and ideas, liked, and commented on by other users, as well as pinned by the user.
 
 ## [Feature List](Feature-List)
 List of features needed for the minimum viable product, MVP
