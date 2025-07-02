@@ -288,3 +288,78 @@ As a user, I want to see the search results in a grid or list format, showing ea
 2. Results update immediately after a search is performed.
 3. If there are no results, display a message: "No Pins found."
 
+---
+
+## 📝 Registration – User Stories
+
+### 22. Sign Up for a New Account
+
+**User Story:**
+As a visitor, I want to create an account using my email, username, and password so that I can start using the platform and posting content.
+
+**Acceptance Criteria:**
+
+1. I can access a "Sign Up" button from the navigation bar.
+2. Clicking "Sign Up" brings up a registration form with fields for email, username, and password.
+3. The form validates that:
+
+   * The email is in a valid format.
+   * The password meets security requirements.
+   * The username is unique.
+4. If all validations pass, my account is created and I’m automatically logged in.
+5. After successful signup, I am redirected to my homepage or profile page.
+6. If the email or username already exists, I see a helpful error message.
+
+---
+
+## 🔐 Authentication – User Stories
+
+### 23. Log In to My Account
+
+**User Story:**
+As a returning user, I want to log in with my email and password so I can access my account and saved content.
+
+**Acceptance Criteria:**
+
+1. I can click on a "Log In" button in the navigation bar.
+2. A login form appears asking for my email and password.
+3. If my credentials are correct, I am logged in and redirected to my homepage or profile.
+4. If my credentials are incorrect, I see an error message explaining the issue.
+5. Once logged in, the navigation bar updates to show my profile and logout options.
+
+### 24. Log Out of My Account
+
+**User Story:**
+As a logged-in user, I want to securely log out so that my session ends and others cannot access my account.
+
+**Acceptance Criteria:**
+
+1. When logged in, I see a "Log Out" option in the navigation bar or dropdown.
+2. Clicking "Log Out" ends my session and redirects me to the homepage or login page.
+3. The navigation bar updates to remove profile-specific links and show “Log In” and “Sign Up” options again.
+
+---
+
+## 🤖 Demo & Reset Password (Bonus)
+
+### 25. Demo User Login
+
+**User Story:**
+As a visitor, I want to use a Demo User login so that I can try out the app without creating a full account.
+
+**Acceptance Criteria:**
+
+1. A "Demo User" button is visible on the login screen.
+2. Clicking it logs me in with a predefined demo account.
+3. I am redirected to the homepage or profile as the demo user.
+
+### 26. Reset Forgotten Password
+
+**User Story:**
+As a user, I want to reset my password if I forget it so that I can regain access to my account.
+
+**Acceptance Criteria:**
+
+1. I can click a “Forgot Password?” link on the login page.
+2. I enter my email and receive instructions via email to reset my password.
+3. I can set a new password and log in again.
