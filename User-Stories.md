@@ -1,390 +1,290 @@
-# Pintrix Feature Documentation
+# 📌 Pintrix Feature Documentation
 
-   
-                 📌 Pin Feature - User Stories
+---
 
-📌 Pin Features (User Stories)
-1. As a user, I want to see all posted Pins in a responsive grid layout
-So that I can browse through the content posted by others easily.
+## 📌 Pin Features – User Stories
 
-Feature Details:
+### 1. View All Pins in Grid Layout
 
-# Pins are displayed in a grid layout that adjusts for both desktop and mobile screens.
+**User Story:**
+As a user, I want to see all posted Pins in a responsive grid layout so that I can browse through the content posted by others easily.
 
-# Each pin shows a preview image.
+**Feature Details:**
 
-# When I hover over a pin image, I see the pin's title and the username of the person who posted it.
+* Pins are displayed in a grid layout that adjusts for both desktop and mobile screens.
+* Each pin shows a preview image.
+* When I hover over a pin image, I see the pin's title and the username of the person who posted it.
+* If no pins are available, I see a message: “No Pins yet!”
 
-# If no pins are available, I see a message: “No Pins yet!”
+**Acceptance Criteria:**
 
-Acceptance Criteria:
+1. Pins are fetched from the backend and shown in a grid.
+2. Layout is responsive and mobile-friendly.
+3. Pins are clickable to view more details (if implemented).
 
-# Pins are fetched from the backend and shown in a grid.
+### 2. Create a New Pin
 
-# Layout is responsive and mobile-friendly.
+**User Story:**
+As a user, I want to create a new Pin with an image, title, and description so that I can contribute my own content and organize it on my board.
 
-# Pins are clickable to view more details (if implemented).
+**Feature Details:**
 
-2. As a user, I want to create a new Pin with an image, title, and description
-So that I can contribute my own content and organize it on my board.
+* I can select and upload an image from my device.
+* I must provide a title (required) and can add an optional description.
+* I must assign the pin to one of my boards.
+* After submitting, my new pin appears on my selected board and in the main grid.
 
-Feature Details:
+**Acceptance Criteria:**
 
-# I can select and upload an image from my device.
+1. Form checks that image, title, and board are filled.
+2. Pin is saved to the database and linked to my user and board.
+3. I receive confirmation or am redirected to the new Pin or Board.
 
-# I must provide a title (required) and can add an optional description.
+### 3. Update a Pin
 
-# I must assign the pin to one of my boards.
+**User Story:**
+As a user, I want to update a Pin I created so that I can fix mistakes or change the content as needed.
 
-# After submitting, my new pin appears on my selected board and in the main grid.
+**Feature Details:**
 
-Acceptance Criteria:
+* I can edit the image, title, description, or assigned board of my pin.
+* Only I (as the owner) can edit my own pins.
+* Any changes I make are saved and updated in the UI and database.
 
-# Form checks that image, title, and board are filled.
+**Acceptance Criteria:**
 
-# Pin is saved to the database and linked to my user and board.
+1. The edit button only appears for my own pins.
+2. The form is pre-filled with the pin’s current data.
+3. After saving, I see the updated pin details.
 
-# I receive confirmation or am redirected to the new Pin or Board.
+### 4. Delete a Pin
 
-3. As a user, I want to update a Pin I created
-So that I can fix mistakes or change the content as needed.
+**User Story:**
+As a user, I want to delete a Pin I created so that I can remove content I no longer want to share.
 
-Feature Details:
+**Feature Details:**
 
-# I can edit the image, title, description, or assigned board of my pin.
+* Only I (as the pin owner) can delete it.
+* Deleting a pin removes it from all associated views, including the board and main grid.
+* I’m asked to confirm before deletion to avoid mistakes.
 
-# Only I (as the owner) can edit my own pins.
+**Acceptance Criteria:**
 
-# Any changes I make are saved and updated in the UI and database.
+1. Delete button only shows for my own pins.
+2. After I confirm, the pin is permanently removed.
+3. The UI updates to reflect the removal.
 
-Acceptance Criteria:
+---
 
-# The edit button only appears for my own pins.
+## 📋 Board Features – User Stories
 
-# The form is pre-filled with the pin’s current data.
+### 5. View Boards on Profile
 
-# After saving, I see the updated pin details.
+**User Story:**
+As a user, I want to view all boards on a user's profile page so I can explore the collections they've created.
 
-4. As a user, I want to delete a Pin I created
-So that I can remove content I no longer want to share.
+**Acceptance Criteria:**
 
-Feature Details:
+1. I can see all Boards a user has created on their profile.
+2. Each Board shows a name and preview.
+3. Boards are clickable and open their detail view.
+4. If the user has no Boards, a message appears: “No Boards yet.”
 
-# Only I (as the pin owner) can delete it.
+### 6. Create Boards & Add/Remove Pins
 
-# Deleting a pin removes it from all associated views, including the board and main grid.
+**User Story:**
+As a user, I want to create new boards and organize my Pins so I can manage and categorize my content.
 
-# I’m asked to confirm before deletion to avoid mistakes.
+**Acceptance Criteria:**
 
-Acceptance Criteria:
+1. I can create a Board with a required name.
+2. The new Board appears in my profile immediately.
+3. I can add and remove my Pins from the Board.
+4. The UI updates instantly when changes are made.
 
-# Delete button only shows for my own pins.
+### 7. Update Boards
 
-# After I confirm, the pin is permanently removed.
+**User Story:**
+As a user, I want to update the name of my boards so I can correct or improve them anytime.
 
-# The UI updates to reflect the removal.
+**Acceptance Criteria:**
 
+1. I see an edit option only for Boards I own.
+2. I can update the Board’s name.
+3. Changes are saved and reflected immediately in the UI.
 
+### 8. Delete Boards
 
-                  📋  Boards Feature - User Stories
+**User Story:**
+As a user, I want to delete Boards I no longer need so I can keep my profile organized.
 
-📋 (BOARDS) Users should be able to view all boards on a user’s profile
-User Story:
+**Acceptance Criteria:**
 
-As a user, I want to view all boards on a user's profile page, so I can explore the collections they've created.
+1. Delete option is only available to the Board’s owner.
+2. I receive a confirmation prompt before deletion.
+3. The Board is removed permanently after confirming.
+4. Pins remain in my collection but are unassigned from the Board.
+5. The UI updates to reflect the deletion.
 
-Details:
+---
 
-When I view someone’s profile, I should see a list or grid of all Boards they’ve created.
+## 💬 Comment Features – User Stories
 
-Each Board should display its name and a preview (e.g., cover image or number of Pins).
+### 9. View Comments on Pins
 
-Clicking a Board should show its Pins.
-
-Acceptance Criteria:
-
-I can see all Boards a user has created on their profile.
-
-Each Board shows a name and preview.
-
-Boards are clickable and open their detail view.
-
-If the user has no Boards, a message appears: “No Boards yet.”
-
-📋 (BOARDS) Users should be able to create new boards and add/remove Pins
-User Story:
-
-As a user, I want to create new boards and organize my Pins, so I can manage and categorize my content.
-
-Details:
-
-I can create a new Board by entering a required name.
-
-After creation, I can add Pins to it or remove them.
-
-I can only add Pins that belong to me.
-
-Acceptance Criteria:
-
-I can create a Board with a required name.
-
-The new Board appears in my profile immediately.
-
-I can add and remove my Pins from the Board.
-
-The UI updates instantly when changes are made.
-
-📋 (BOARDS) Users should be able to update their boards
-User Story:
-
-As a user, I want to update the name of my boards, so I can correct or improve them anytime.
-
-Details:
-
-I can change the name of any Board I own.
-
-Only the Board owner should have this option.
-
-Acceptance Criteria:
-
-I see an edit option only for Boards I own.
-
-I can update the Board’s name.
-
-Changes are saved and reflected immediately in the UI.
-
-📋 (BOARDS) Users should be able to delete their boards
-User Story:
-
-As a user, I want to delete Boards I no longer need, so I can keep my profile organized.
-
-Details:
-
-I can delete Boards that I own.
-
-Deleting removes the Board from my profile and unassigns Pins.
-
-I should get a confirmation before deletion.
-
-Acceptance Criteria:
-
-Delete option is only available to the Board’s owner.
-
-I receive a confirmation prompt before deletion.
-
-The Board is removed permanently after confirming.
-
-Pins remain in my collection but are unassigned from the Board.
-
-The UI updates to reflect the deletion.
-
-
-
-                  💬 Comments Feature - User Stories
-
-📌 (COMMENTS) Users should be able to view all comments on a pin
-User Story:
+**User Story:**
 As a user, I want to see all the comments on a pin so I can read what others have shared about it.
 
-Functionality:
+**Acceptance Criteria:**
 
-When I'm viewing a pin's detail page, I want to see a list of all comments related to that pin.
+1. All comments for a pin appear in reverse chronological order.
+2. Each comment displays the author’s username and timestamp.
+3. If no comments exist, I see a message: “No comments yet.”
 
-I want each comment to show the comment text, the username of the commenter, and when it was posted.
+### 10. Create a Comment
 
-Acceptance Criteria:
-
-All comments for a pin appear in reverse chronological order.
-
-Each comment displays the author’s username and timestamp.
-
-If no comments exist, I see a message: “No comments yet.”
-
-💬 (COMMENTS) Users should be able to create new comments on a pin
-User Story:
+**User Story:**
 As a logged-in user, I want to add a comment to a pin so I can share my thoughts.
 
-Functionality:
+**Acceptance Criteria:**
 
-I want to type my comment into a comment box and submit it.
+1. The comment form is only visible if I'm logged in.
+2. When I submit a comment, it gets saved to the database and shows up immediately.
+3. My username and the time I posted should display with my comment.
 
-I want my comment to be added to the list of existing comments.
+### 11. Update a Comment
 
-I want to be restricted from commenting unless I’m logged in.
-
-Acceptance Criteria:
-
-The comment form is only visible if I'm logged in.
-
-When I submit a comment, it gets saved to the database and shows up immediately.
-
-My username and the time I posted should display with my comment.
-
-✏️ (COMMENTS) Users should be able to update their comments on a pin
-User Story:
+**User Story:**
 As a user, I want to be able to edit comments I’ve written so I can fix mistakes or make updates.
 
-Functionality:
+**Acceptance Criteria:**
 
-I want the option to edit my own comments.
+1. The edit option is only available for comments I’ve written.
+2. After editing, the comment updates in the comment list.
+3. The edited comment is saved in the database and shows the latest version.
 
-I want to be sure only I (the author) can edit my comments.
+### 12. Delete a Comment
 
-I want the timestamp to reflect when the comment was last updated.
-
-Acceptance Criteria:
-
-The edit option is only available for comments I’ve written.
-
-After editing, the comment updates in the comment list.
-
-The edited comment is saved in the database and shows the latest version.
-
-🗑 (COMMENTS) Users should be able to delete their comment from a pin
-User Story:
+**User Story:**
 As a user, I want to be able to delete a comment I’ve made so I can remove things I no longer want to share.
 
-Functionality:
+**Acceptance Criteria:**
 
-I want to see a delete option for comments I wrote.
+1. Only comments I authored show a delete button.
+2. I must confirm before my comment is removed.
+3. The UI updates right after the deletion.
 
-I want to be asked to confirm before the comment is deleted.
+---
 
-Once deleted, I want the comment to be removed from the list.
+## ❤️ Favorites Feature – User Stories
 
-Acceptance Criteria:
+### 13. View Favorited Pins
 
-Only comments I authored show a delete button.
+**User Story:**
+As a user, I want to see all Pins I have favorited so I can revisit them easily.
 
-I must confirm before my comment is removed.
+**Acceptance Criteria:**
 
-The UI updates right after the deletion.
+1. I can access a "Favorites" section from my profile or the navigation bar.
+2. The Pins I have favorited are shown in a grid format.
+3. Each Pin in the grid shows its image, title, and other relevant details.
+4. Only my own (logged-in user’s) favorited Pins are visible.
+5. If I have not favorited any Pins, I see the message: "No favorites yet."
 
+### 14. Favorite a Pin
 
+**User Story:**
+As a logged-in user, I want to favorite a Pin so I can save it for later.
 
-                 ❤️ Favorites Feature - User Stories
+**Acceptance Criteria:**
 
-🧩 1. As a user, I want to see all Pins I have favorited, so I can revisit them easily.
-Acceptance Criteria:
+1. Each Pin has a "favorite" button (e.g., a heart icon).
+2. Clicking the button adds the Pin to my list of favorites in the database.
+3. The heart icon turns red or visually updates when the Pin is favorited.
+4. The favorited Pin is then visible in my "Favorites" section.
 
-# I can access a "Favorites" section from my profile or the navigation bar.
+### 15. Unfavorite a Pin
 
-# The Pins I have favorited are shown in a grid format.
+**User Story:**
+As a logged-in user, I want to unfavorite a Pin so I can remove it from my favorites.
 
-# Each Pin in the grid shows its image, title, and other relevant details.
+**Acceptance Criteria:**
 
-# Only my own (logged-in user’s) favorited Pins are visible.
+1. Favorited Pins display an “unfavorite” button.
+2. Clicking the unfavorite button removes the Pin from my list of favorites in the database.
+3. The heart icon visually updates.
+4. The Pin is removed from my "Favorites" section.
 
-# If I have not favorited any Pins, I see the message: "No favorites yet."
+---
 
-🧩 2. As a logged-in user, I want to favorite a Pin, so I can save it for later.
-Acceptance Criteria:
+## 🏷️ Label Feature – Bonus User Stories
 
-# Each Pin has a "favorite" button (e.g., a heart icon).
+### 16. View Labels on Pins
 
-# Clicking the button adds the Pin to my list of favorites in the database.
-
-# The heart icon turns red or visually updates when the Pin is favorited.
-
-# The favorited Pin is then visible in my "Favorites" section.
-
-🧩 3. As a logged-in user, I want to unfavorite a Pin, so I can remove it from my favorites.
-Acceptance Criteria:
-
-# Favorited Pins display an “unfavorite” button (e.g., a red heart that turns gray/white on click).
-
-# Clicking the unfavorite button removes the Pin from my list of favorites in the database.
-
-# The heart icon visually updates to show the Pin is no longer favorited.
-
-# The Pin is removed from my "Favorites" section.
-
-
-
-               🏷️ LABEL-Bonus Feature - User Stories
-🏷️ LABEL-BONUS - View Labels on Pins
-User Story
+**User Story:**
 As a user, I want to view all labels/tags associated with each Pin so that I can understand the category or topic of a Pin.
 
-Tasks:
+**Acceptance Criteria:**
 
-Each Pin should display its labels (e.g., "Flowers", "Chips") in both detail and grid views.
+1. All labels for a Pin are visible wherever the Pin is displayed.
+2. If a Pin has no labels, no label section should be shown.
 
-Labels should help users understand the topic of the Pin.
+### 17. Add Labels to Pins
 
-Acceptance Criteria:
-
-All labels for a Pin are visible wherever the Pin is displayed.
-
-If a Pin has no labels, no label section should be shown.
-
-🏷️ LABEL-BONUS - Add Labels to Pins
-User Story
+**User Story:**
 As a user, I want to add one or more labels to Pins I own so that I can better categorize them.
 
-Tasks:
+**Acceptance Criteria:**
 
-Users should be able to select from existing labels or create new ones.
+1. Add label option is only available for Pins owned by the logged-in user.
+2. Users can select existing labels or create a new label.
+3. Added labels are saved in the database and immediately shown on the Pin.
 
-Only the owner of a Pin can add labels to it.
+### 18. Update Labels on Pins
 
-Acceptance Criteria:
-
-Add label option is only available for Pins owned by the logged-in user.
-
-Users can select existing labels or create a new label.
-
-Added labels are saved in the database and immediately shown on the Pin.
-
-🏷️ LABEL-BONUS - Update Labels on Pins
-User Story
+**User Story:**
 As a user, I want to be able to update the labels on my own Pins so that I can change or reorganize their categories at any time.
 
-Tasks:
+**Acceptance Criteria:**
 
-Users can add or remove labels from their Pins.
+1. Update label option is only available for Pins owned by the logged-in user.
+2. Users can add or remove labels.
+3. Changes are saved and reflected immediately in the UI.
 
-Only the owner of a Pin can update its labels.
+### 19. Delete Labels from Pins
 
-Acceptance Criteria:
-
-Update label option is only available for Pins owned by the logged-in user.
-
-Users can add or remove labels.
-
-Changes are saved and reflected immediately in the UI.
-
-🏷️ LABEL-BONUS - Delete Labels from Pins
-User Story
+**User Story:**
 As a user, I want to delete labels from my own Pins so that I can clean up or reassign them as needed.
 
-Tasks:
+**Acceptance Criteria:**
 
-Only the owner of a Pin can delete its labels.
+1. Delete label option is only available for Pins owned by the logged-in user.
+2. After deletion, the label is no longer shown on the Pin.
+3. Changes are saved in the database and reflected in the UI.
 
-Deleting a label removes its association from the Pin (but not from the system if used elsewhere).
+---
 
-Acceptance Criteria:
+## 🔍 Search by Label – Bonus User Stories
 
-Delete label option is only available for Pins owned by the logged-in user.
+### 20. Search Pins by Label
 
-After deletion, the label is no longer shown on the Pin.
+**User Story:**
+As a user, I want to search for Pins by typing or selecting a label from a list so I can quickly find Pins in a specific category.
 
-Changes are saved in the database and reflected in the UI.
+**Acceptance Criteria:**
 
+1. Users can search Pins by label.
+2. Only Pins with the selected label are shown in the results.
+3. If no Pins match the label, display a message: "No Pins found for this label."
 
+### 21. View Results of Search
 
-                     🏷️ Label/Bonus Feature - User Stories
-🏷️ Label Feature User Stories
-As a user, I want to see all the labels/tags associated with a Pin in the Pin detail or grid view, so that I can easily identify its category or topic.
+**User Story:**
+As a user, I want to see the search results in a grid or list format, showing each Pin’s image, title, and labels so I can easily browse relevant Pins.
 
-As the owner of a Pin, I want to be able to add one or more labels to my Pins when creating or editing them, so that I can organize my content better.
+**Acceptance Criteria:**
 
-As the owner of a Pin, I want to be able to update (add or remove) labels on my Pins, so I can manage and change how they are categorized over time.
+1. All Pins matching the search label are displayed.
+2. Results update immediately after a search is performed.
+3. If there are no results, display a message: "No Pins found."
 
-As the owner of a Pin, I want to remove labels from my Pins, and have the system reflect the update immediately, without deleting the label entirely if it’s used elsewhere.
-
-🔍 Search by Label Feature User Stories
-As a user, I want to search for Pins by typing or selecting a label from a list, so I can quickly find Pins in a specific category.
-
-As a user, I want to see the search results in a grid or list format, showing each Pin’s image, title, and labels, so I can easily browse relevant Pins.
