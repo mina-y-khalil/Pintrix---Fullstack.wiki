@@ -1,4 +1,6 @@
-# Home
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/pintrix-wiki.jpg" alt="Wiki" />
+</p>
 
 
 Welcome to the Pintrix Wiki!
