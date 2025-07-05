@@ -1,9 +1,16 @@
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## Comments
-* A logged in user may delete one of their own Comments, removing it from the list of visible Comments without causing a refresh/redirect.
+## Users
+* A user can Signup, Login, or Logout of the website
 
-* `DELETE /api/comments/:id`
+* Signup
+* `POST: /api/users/`
+
+Login
+* `POST: /api/session/`
+
+Logout
+`DELETE: /api/session/`
 
 
 ## Likes
