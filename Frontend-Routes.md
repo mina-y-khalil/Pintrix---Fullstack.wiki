@@ -1,10 +1,6 @@
 # Flask Frontend Routes
 
-These are the Flask routes used to serve the frontend of the application. In a React-Redux SPA, most of these routes would serve the same `index.html` file to let React Router take over routing on the client side.
 
-If you're using Flask to serve the React app, these routes will deliver the SPA shell. Otherwise, they can render Jinja templates for SSR or fallback handling.
-
----
 
 ## Homepage / Feed
 
@@ -114,16 +110,5 @@ def user_profile(user_id):
     return render_template('index.html')
 ```
 
----
 
-## Catch-All Route (Optional for SPA)
 
-To make sure all unknown paths render the React app:
-
-```python
-@app.route('/<path:path>')
-def catch_all(path):
-    return render_template('index.html')
-```
-
-> **Note:** All these routes serve the same frontend SPA entry file (like `index.html`), assuming the React app handles routing client-side. If you're using Flask with Jinja templates for rendering pages server-side, each `render_template()` would point to a unique `.html` file instead.
