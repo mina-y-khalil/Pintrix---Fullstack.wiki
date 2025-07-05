@@ -1,33 +1,129 @@
-## /login
-### Log in page
-This page displays a log in form
+# Flask Frontend Routes
 
-* `GET /login`
-* `POST /login`
+These are the Flask routes used to serve the frontend of the application. In a React-Redux SPA, most of these routes would serve the same `index.html` file to let React Router take over routing on the client side.
 
-## /signup
-This page displays a signup form.
+If you're using Flask to serve the React app, these routes will deliver the SPA shell. Otherwise, they can render Jinja templates for SSR or fallback handling.
 
-### Sign up page
-* `GET /signup`
-* `POST /signup`
+---
 
-## /
-This page displays the ten most recent Pins and their Likes, as well as a navigation bar with login/signup or logout buttons. Each Pin has an update and delete button if it belongs to the currently logged in user. Logged in users can Like the Pins on this page.
+## Homepage / Feed
 
-* `GET /`
-* `POST /pins/:id/likes`
-* `DELETE /pins/:id/likes`
+```python
+@app.route('/')
+def index():
+    return render_template('index.html')  # Or serve React entrypoint
+```
 
-## `/pins`
-This page displays a form with which a logged in user can craft a new Pin, as well as a navigation bar with login/signup or logout buttons.
+---
 
-* `POST /pins`
-## `/pins/:id`
-This page displays individual Pins with associated Comments and Likes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the Pin, this page also displays an update and delete button. Logged in users can Like the Pin and Comments on this page, and can post Comments. The logged in owners of those Comments can update or delete them.
+## Login Page
 
-* `GET /pins/:id`
-* `POST /pins/:id/likes`
-* `DELETE /pins/:id/likes`
-* `POST /pins/:id/comments`
-* `DELETE /pins/:id/comments`
+```python
+@app.route('/login')
+def login():
+    return render_template('index.html')  # React handles /login route
+```
+
+---
+
+## Signup Page
+
+```python
+@app.route('/signup')
+def signup():
+    return render_template('index.html')
+```
+
+---
+
+## Single Pin View
+
+```python
+@app.route('/pins/<int:pin_id>')
+def show_pin(pin_id):
+    return render_template('index.html')
+```
+
+---
+
+## Create Pin Page
+
+```python
+@app.route('/create-pin')
+def create_pin():
+    return render_template('index.html')
+```
+
+---
+
+## Edit Pin Page
+
+```python
+@app.route('/pins/<int:pin_id>/edit')
+def edit_pin(pin_id):
+    return render_template('index.html')
+```
+
+---
+
+## All Boards Page
+
+```python
+@app.route('/boards')
+def all_boards():
+    return render_template('index.html')
+```
+
+---
+
+## Single Board View
+
+```python
+@app.route('/boards/<int:board_id>')
+def show_board(board_id):
+    return render_template('index.html')
+```
+
+---
+
+## Create Board Page
+
+```python
+@app.route('/create-board')
+def create_board():
+    return render_template('index.html')
+```
+
+---
+
+## Favorites Page
+
+```python
+@app.route('/favorites')
+def favorites():
+    return render_template('index.html')
+```
+
+---
+
+## User Profile Page
+
+```python
+@app.route('/profile/<int:user_id>')
+def user_profile(user_id):
+    return render_template('index.html')
+```
+
+---
+
+## Catch-All Route (Optional for SPA)
+
+To make sure all unknown paths render the React app:
+
+```python
+@app.route('/<path:path>')
+def catch_all(path):
+    return render_template('index.html')
+```
+
+> **Note:** All these routes serve the same frontend SPA entry file (like `index.html`), assuming the React app handles routing client-side. If you're using Flask with Jinja templates for rendering pages server-side, each `render_template()` would point to a unique `.html` file instead.
