@@ -28,53 +28,44 @@ The Redux state in this Pinterest clone is organized to efficiently manage user 
          id: 1,
          title: "Flamingo",
          description: "Cutest flamingo in town",
-         saved: false,
-         board_id: null
       },
       2: {
          id: 2,
          title: "Brown Kitty",
          description: "Big scary kitty",
-         saved: true,
-         board_id: 1
       },
       3: {
          id: 3,
          title: "Gorilla",
          description: "Nice gorilla",
-         saved: true,
-         board_id: 1
       },
       4: {
          id: 4,
          title: "Banana",
          description: "It's yellow",
-         saved: false,
-         board_id: null
       },
    },
    comments: {
       1: {
          id: 1,
-         title: "Flamingo",
-         description: "Cutest flamingo in town",
-         saved: false,
-         board_id: null
+         pin_id: 2,
+         user_id: 3,
+         content: "Cutest flamingo in town",
+         created_at: "2025-07-05T14:00:00Z"
+
       },
    },
    favorites: {
-      1: {
-         id: 1,
-         title: "Flamingo",
-         description: "Cutest flamingo in town",
-         saved: false,
-         board_id: null
+       byId: {
+         1: { id: 1, user_id: 1, pin_id: 2, created_at: "2025-07-05T14:10:00Z" }
+       },
+       allIds: [1]
       },
 },
    session: {
       user: {
          id: 1,
-         name: 'Demo'
+         username: 'Demo'
       }
    },
    errors: [
