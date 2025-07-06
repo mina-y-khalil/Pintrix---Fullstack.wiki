@@ -97,7 +97,7 @@ Reusable modal frames for confirming critical user actions like deletion.
 Clear use of contrast and button states.
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_07.jpg" alt="Confirmation" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_07.jpg" alt="Confirmation" width="300" />
 </p>
 
 ---
