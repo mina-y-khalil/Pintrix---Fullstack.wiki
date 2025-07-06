@@ -12,46 +12,84 @@ Below is the DB Diagram for the **Pintrix** project, outlining all core tables a
 
 ### Tables Overview
 
-#### **users**
-- `id` (int) – Primary Key  
-- `username` (varchar)  
-- `email` (varchar)  
-- `hashed_password` (varchar)  
+### `users`
 
-#### **pins**
-- `id` (int) – Primary Key  
-- `user_id` (int) – Foreign Key → users  
-- `image_url` (varchar)  
-- `title` (varchar)  
-- `description` (text)  
-- `link` (varchar)  
+| column name     | data type | details                        |
+|------------------|------------|--------------------------------|
+| id               | integer    | not null, primary key          |
+| username         | varchar    | not null                       |
+| email            | varchar    | not null, indexed, unique      |
+| hashed_password  | varchar    | not null                       |
 
-#### **boards**
-- `id` (int) – Primary Key  
-- `user_id` (int) – Foreign Key → users  
-- `name` (varchar)  
+---
 
-#### **board_pins** (join table)
-- `id` (int) – Primary Key  
-- `board_id` (int) – Foreign Key → boards  
-- `pin_id` (int) – Foreign Key → pins  
+### `pins`
 
-#### **comments**
-- `id` (int) – Primary Key  
-- `user_id` (int) – Foreign Key → users  
-- `pin_id` (int) – Foreign Key → pins  
-- `text` (text)  
+| column name | data type | details                      |
+|--------------|------------|------------------------------|
+| id           | integer    | not null, primary key        |
+| user_id      | integer    | not null, foreign key → users |
+| image_url    | varchar    | not null                     |
+| title        | varchar    | not null                     |
+| description  | text       |                              |
+| link         | varchar    |                              |
 
-#### **favorites**
-- `id` (int) – Primary Key  
-- `user_id` (int) – Foreign Key → users  
-- `pin_id` (int) – Foreign Key → pins  
+---
 
-#### **labels**
-- `id` (int) – Primary Key  
-- `name` (varchar)  
+### `boards`
 
-#### **pin_labels** (join table)
-- `id` (int) – Primary Key  
-- `pin_id` (int) – Foreign Key → pins  
-- `label_id` (int) – Foreign Key → labels  
+| column name | data type | details                      |
+|--------------|------------|------------------------------|
+| id           | integer    | not null, primary key        |
+| user_id      | integer    | not null, foreign key → users |
+| name         | varchar    | not null                     |
+
+---
+
+### `board_pins` *(join table)*
+
+| column name | data type | details                      |
+|--------------|------------|------------------------------|
+| id           | integer    | not null, primary key        |
+| board_id     | integer    | not null, foreign key → boards |
+| pin_id       | integer    | not null, foreign key → pins  |
+
+---
+
+### `comments`
+
+| column name | data type | details                       |
+|--------------|------------|-------------------------------|
+| id           | integer    | not null, primary key         |
+| user_id      | integer    | not null, foreign key → users  |
+| pin_id       | integer    | not null, foreign key → pins   |
+| text         | text       | not null                      |
+
+---
+
+### `favorites`
+
+| column name | data type | details                       |
+|--------------|------------|-------------------------------|
+| id           | integer    | not null, primary key         |
+| user_id      | integer    | not null, foreign key → users  |
+| pin_id       | integer    | not null, foreign key → pins   |
+
+---
+
+### `labels`
+
+| column name | data type | details         |
+|--------------|------------|-----------------|
+| id           | integer    | primary key      |
+| name         | varchar    | not null         |
+
+---
+
+### `pin_labels` *(join table)*
+
+| column name | data type | details                      |
+|--------------|------------|------------------------------|
+| id           | integer    | not null, primary key        |
+| pin_id       | integer    | not null, foreign key → pins |
+| label_id     | integer    | not null, foreign key → labels |
