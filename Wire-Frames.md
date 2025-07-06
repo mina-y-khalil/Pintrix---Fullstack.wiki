@@ -1,9 +1,114 @@
-Wire Frames
+# 🧩 Wireframes – Pintrix
+
+These wireframes were professionally designed using **Figma** and are available to preview interactively via the following prototype link:
+
+🔗 [Click here to interact with the full design](https://www.figma.com/proto/qjpgI1kclIvb0A16HV2gYt/Pintrix?node-id=1-7&p=f&t=IhRTB8pB7kSodR3R-0&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A7)  
+You can click, hover, and navigate the interface just like using a real web app.
+
+All designs are fully component-based and follow clean UI/UX practices using modern design tools and structured workflows.
+
+---
+
+## 🏠 Home Page
+
+Welcome screen with branding, illustration, and entry points to the rest of the app.  
+🔸 You can click any of the tabs (e.g., **Add New Pin**, **Manage Pins**, **Login**, **Signup**) and navigate to the respective pages.
 
 <p align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2VqeTlubzg5dHVrOGsxaWViN2Z4a3UzMWdkampteWdrN2pmeGcyMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UFGj6EYw5JhMQ/giphy.gif" alt="I am on it" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_04.jpg" alt="Home Page" />
 </p>
 
-I’m currently working on the wireframes using Figma — something big is in the works.
+---
 
-Mina Khalil
+## 🔐 Login Page
+
+A minimal login form focused on clarity and visual balance.  
+✅ Clean vector art was used to add personality without overwhelming the user.  
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_02.jpg" alt="Login" />
+</p>
+
+---
+
+## 📝 Signup Page
+
+Structured layout for user registration.  
+✅ Clean design and vector illustrations used  
+🔺 Error messages and inline validations will be added in a future iteration.
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_01.jpg" alt="Signup" />
+</p>
+
+---
+
+## 📌 Pin Details
+
+Full view of a single pin, including:
+- Owner info
+- Rating
+- Likes
+- Comments (with edit/delete if authorized)
+- Favorite toggle and interaction overlay
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_05.jpg" alt="Pin Details" />
+</p>
+
+---
+
+## ❤️ Favorites Page
+
+Displays all user-favorited pins using the same consistent card layout.  
+Simplified layout for focused browsing.
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_03.jpg" alt="Favorites" />
+</p>
+
+---
+
+## 🛠️ Manage Pins (Admin View)
+
+Allows authorized users to update or delete existing pins.  
+Button states are color-coded for intuitive action recognition.
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_08.jpg" alt="Manage Pins" />
+</p>
+
+---
+
+## 🧾 Pin Details Form
+
+Used to create or edit a pin entry.  
+Follows clear form structure with future support for validation and image upload.
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_09.jpg" alt="Pin Details Form" />
+</p>
+
+---
+
+## ❗ Confirmation Modals
+
+Reusable modal frames for confirming critical user actions like deletion.  
+Clear use of contrast and button states.
+
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_07.jpg" alt="Confirmation" />
+</p>
+
+---
+
+## 🛠️ Tools Used
+
+| Tool         | Purpose               |
+|--------------|------------------------|
+| ![Figma](https://img.shields.io/badge/Figma-Design-blue?logo=figma) | Wireframing, UI layout, prototyping |
+| ![Photoshop](https://img.shields.io/badge/Photoshop-Visuals-001E36?logo=adobe-photoshop&logoColor=white) | Graphic editing, color adjustments |
+| ![Illustrator](https://img.shields.io/badge/Illustrator-Vectors-FF9A00?logo=adobe-illustrator&logoColor=white) | Vector illustrations used in UI     |
+
+---
+
