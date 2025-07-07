@@ -75,7 +75,7 @@ Allows authorized users to update or delete existing pins.
 Button states are color-coded for intuitive action recognition.
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_08.jpg" alt="Manage Pins" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_09-1.jpg" alt="Manage Pins" />
 </p>
 
 ---
@@ -86,7 +86,7 @@ Used to create or edit a pin entry.
 Follows clear form structure with future support for validation and image upload.
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_09.jpg" alt="Pin Details Form" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_10.jpg" alt="Pin Details Form" />
 </p>
 
 ---
