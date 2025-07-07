@@ -62,7 +62,7 @@ Full view of a single pin, including:
 - Rating
 - Likes
 - Comments (with edit/delete if authorized)
-- Favorite/Add to board toggles and interaction overlay
+- Favorite toggle and “Add to Board” action with interactive overlay
 
 <p align="center">
   <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_06.jpg" alt="Pin Details" />
@@ -128,3 +128,4 @@ Clear use of contrast and button states.
 
 ---
 
+<p align="center"><sub>Designed and developed by the PyMasters team – Laquisha Raye, Leo Angulo, Mina Khalil, Thomas Yemane</sub></p>
