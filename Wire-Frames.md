@@ -129,3 +129,5 @@ Clear use of contrast and button states.
 ---
 
 <p align="center"><sub>Designed and developed by the PyMasters team – Laquisha Raye, Leo Angulo, Mina Khalil, Thomas Yemane</sub></p>
+<p align="center"><sub>This project was built as part of the Mod 6 Group Project at App Academy.</sub></p>
+
