@@ -15,7 +15,7 @@ Welcome screen with branding, illustration, and entry points to the rest of the 
 🔸 You can click any of the tabs (e.g., **Add New Pin**, **Manage Pins**, **Login**, **Signup**) and navigate to the respective pages.
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_05-2.jpg" alt="Home Page" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_06-1.jpg" alt="Home Page" />
 </p>
 
 ---
@@ -24,10 +24,10 @@ Welcome screen with branding, illustration, and entry points to the rest of the 
 
 Dedicated space for users to organize their pins into thematic collections (e.g., Recipes, Travel).  
 ✅ Each board shows a thumbnail preview of its pins and total pin count.  
-🔸 Users can create new boards or delete them.
+🔸 Users can create, rename, or delete boards.
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_01-2.jpg" alt="Boards Page" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_02-3.jpg" alt="Boards Page" />
 </p>
 
 ---
@@ -38,7 +38,7 @@ A minimal login form focused on clarity and visual balance.
 ✅ Clean vector art was used to add personality without overwhelming the user.  
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_03-2.jpg" alt="Login" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_04-3.jpg" alt="Login" />
 </p>
 
 ---
@@ -50,7 +50,7 @@ Structured layout for user registration.
 🔺 Error messages and inline validations will be added in a future iteration.
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_02-2.jpg" alt="Signup" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_03-3.jpg" alt="Signup" />
 </p>
 
 ---
@@ -59,13 +59,12 @@ Structured layout for user registration.
 
 Full view of a single pin, including:
 - Owner info
-- Rating
 - Likes
 - Comments (with edit/delete if authorized)
 - Favorite toggle and “Add to Board” action with interactive overlay
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_06.jpg" alt="Pin Details" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_07-1.jpg" alt="Pin Details" />
 </p>
 
 ---
@@ -76,7 +75,7 @@ Displays all user-favorited pins using the same consistent card layout.
 Simplified layout for focused browsing.
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_04-1.jpg" alt="Favorites" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_05-3.jpg" alt="Favorites" />
 </p>
 
 ---
@@ -87,7 +86,7 @@ Allows authorized users to update or delete existing pins.
 Button states are color-coded for intuitive action recognition.
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_09-1.jpg" alt="Manage Pins" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_11.jpg" alt="Manage Pins" />
 </p>
 
 ---
@@ -98,7 +97,7 @@ Used to create or edit a pin entry.
 Follows clear form structure with future support for validation and image upload.
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_10.jpg" alt="Pin Details Form" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix_Page_12.jpg" alt="Pin Details Form" />
 </p>
 
 ---
