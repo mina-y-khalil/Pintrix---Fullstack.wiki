@@ -28,7 +28,14 @@
 - [ ] Users should be able to update their comments on a pin.
 - [ ] Users should be able to delete their comment from a pin.
 
-### Bonus: Lables
+### Demo users
+- [ ] Demo users should be able to logon without creating an account.
+- [ ] Demo user logs in and should have access to all of the apps features.
+- [ ] Demo user data should reset or remain isolated to prevent permanent changes. (they cant delete other users content) 
+- [ ] Demo users login button should show on login page.
+
+
+### Bonus: Labels
 - [ ] Users should be able to view labels on Pins.
 - [ ] Users should be able to add labels to their Pins.
 - [ ] Users should be able to update labels on their Pins.
