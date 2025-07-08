@@ -34,7 +34,7 @@ Feature Details:
 
 - I must assign the pin to one of my boards.
 
-# After submitting, my new pin appears on my selected board and in the main grid.
+- After submitting, my new pin appears on my selected board and in the main grid.
 
 Acceptance Criteria:
 
@@ -82,11 +82,10 @@ Acceptance Criteria:
 
 - The UI updates to reflect the removal.
 
-
 ---
 
-
 📋 Board Features – User Stories
+
 2.1 View Boards on Profile
 User Story: I want to view all boards on a user's profile page so I can explore the collections they've created.
 
@@ -139,11 +138,10 @@ Acceptance Criteria:
 
 - The UI updates to reflect the deletion.
 
-
 ----
 
-
 💬 Comment Features – User Stories
+
 3.1 View Comments on Pins
 User Story: I want to see all the comments on a pin so I can read what others have shared about it.
 
@@ -188,11 +186,10 @@ Acceptance Criteria:
 
 - The UI updates right after the deletion.
 
-
 ---
 
-
 ❤️ Favorites Feature – User Stories
+
 4.1 View Favorited Pins
 User Story: I want to see all Pins I have favorited so I can revisit them easily.
 
@@ -234,11 +231,10 @@ Acceptance Criteria:
 
 - The Pin is removed from my "Favorites" section.
 
-
 ---
 
-
 📝 Registration – User Stories
+
 5.1 Sign Up for a New Account
 User Story: I want to create an account using my email, username, and password so I can start using the platform and posting content.
 
@@ -267,6 +263,7 @@ The form validates that:
 
 
 🔐 Authentication – User Stories
+
 6.1 Log In to My Account
 User Story: I want to log in with my email and password so I can access my account and saved content.
 
@@ -296,6 +293,7 @@ Acceptance Criteria:
 ---
 
 👤 Demo User Login – Required Feature
+
 7.1 Demo User Login
 User Story: I want to use a Demo User login so I can try out the app without creating a full account.
 
@@ -317,7 +315,8 @@ Acceptance Criteria:
 
 ---
 
-🔁 Reset Forgotten Password – User Story (Detailed)
+🔁 Reset Forgotten Password – User Story 
+
 8.1 Reset Forgotten Password
 User Story: I want a secure and simple way to reset my password so I can regain access to my account.
 
@@ -360,6 +359,7 @@ Acceptance Criteria:
 ---
 
 🏷️ Label Feature – Bonus User Stories
+
 9.1 View Labels on Pins
 User Story: I want to view all labels/tags associated with each Pin so that I can understand the category or topic of a Pin.
 
@@ -405,6 +405,7 @@ Acceptance Criteria:
 ---
 
 🔍 Search by Label – Bonus User Stories
+
 10.1 Search Pins by Label
 User Story: I want to search for Pins by typing or selecting a label from a list so I can quickly find Pins in a specific category.
 
