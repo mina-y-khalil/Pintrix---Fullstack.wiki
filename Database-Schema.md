@@ -5,9 +5,8 @@ Below is the DB Diagram for the **Pintrix** project, outlining all core tables a
 ### 🔗 [View Live Diagram on dbdiagram.io](https://dbdiagram.io/d/Pintrix-6863017ff413ba350899873d)
 
 <p align="center">
-  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix.png" alt="DB Diagram" />
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/07/Pintrix-1.png" alt="DB Diagram" />
 </p>
-
 ---
 
 ### Tables Overview
@@ -21,6 +20,7 @@ Below is the DB Diagram for the **Pintrix** project, outlining all core tables a
 | email            | varchar    | not null, indexed, unique      |
 | hashed_password  | varchar    | not null                       |
 | created_at       | timestamp  | not null, defaults to now      |
+| updated_at       | timestamp  | not null, auto-updated         |
 
 ---
 
@@ -35,6 +35,7 @@ Below is the DB Diagram for the **Pintrix** project, outlining all core tables a
 | description   | text       |                                     |
 | likes_count   | integer    | defaults to 0                       |
 | created_at    | timestamp  | not null, defaults to now           |
+| updated_at    | timestamp  | not null, auto-updated              |
 
 ---
 
@@ -46,6 +47,7 @@ Below is the DB Diagram for the **Pintrix** project, outlining all core tables a
 | user_id      | integer    | not null, foreign key → users       |
 | name         | varchar    | not null                            |
 | created_at   | timestamp  | not null, defaults to now           |
+| updated_at   | timestamp  | not null, auto-updated              |
 
 ---
 
@@ -57,6 +59,7 @@ Below is the DB Diagram for the **Pintrix** project, outlining all core tables a
 | board_id     | integer    | not null, foreign key → boards        |
 | pin_id       | integer    | not null, foreign key → pins          |
 | created_at   | timestamp  | not null, defaults to now             |
+| updated_at   | timestamp  | not null, auto-updated                |
 
 ---
 
@@ -69,6 +72,7 @@ Below is the DB Diagram for the **Pintrix** project, outlining all core tables a
 | pin_id       | integer    | not null, foreign key → pins          |
 | text         | text       | not null                              |
 | created_at   | timestamp  | not null, defaults to now             |
+| updated_at   | timestamp  | not null, auto-updated                |
 
 ---
 
@@ -80,16 +84,18 @@ Below is the DB Diagram for the **Pintrix** project, outlining all core tables a
 | user_id      | integer    | not null, foreign key → users         |
 | pin_id       | integer    | not null, foreign key → pins          |
 | created_at   | timestamp  | not null, defaults to now             |
+| updated_at   | timestamp  | not null, auto-updated                |
 
 ---
 
 ### `labels`
 
-| column name | data type | details               |
-|--------------|------------|-----------------------|
-| id           | integer    | primary key            |
-| name         | varchar    | not null               |
-| created_at   | timestamp  | not null, defaults to now |
+| column name | data type | details                   |
+|--------------|------------|---------------------------|
+| id           | integer    | primary key                |
+| name         | varchar    | not null                   |
+| created_at   | timestamp  | not null, defaults to now  |
+| updated_at   | timestamp  | not null, auto-updated     |
 
 ---
 
@@ -101,3 +107,4 @@ Below is the DB Diagram for the **Pintrix** project, outlining all core tables a
 | pin_id       | integer    | not null, foreign key → pins          |
 | label_id     | integer    | not null, foreign key → labels        |
 | created_at   | timestamp  | not null, defaults to now             |
+| updated_at   | timestamp  | not null, auto-updated                |
