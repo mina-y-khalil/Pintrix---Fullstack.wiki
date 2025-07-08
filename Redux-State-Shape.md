@@ -14,14 +14,12 @@ The Redux state in this Pinterest clone is organized to efficiently manage user 
          id: 1,
          user_id: 3
          title: "Unicorns",
-         description: "Pretty ponies with horns",
          pins: [1, 2, 3, 4]
       },
       2: {
          id: 2,
          user_id: 2
          title: "Colors",
-         description: "All the best colors!",
          pins: [5, 6, 7, 8]
       },
    },
@@ -76,12 +74,6 @@ The Redux state in this Pinterest clone is organized to efficiently manage user 
       user: {
          id: 1,
          username: 'Demo'
-      }
+      },
    },
-   errors: [
-         "Unauthorized",
-         "Incorrect username/password combination",
-         "Title cannot exceed 20 characters in length"
-      ]
-}
 </pre>
