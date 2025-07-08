@@ -1,109 +1,64 @@
-## Homepage / Feed
+# Frontend Routes – Pintrix.com
 
-```python
-@app.route('/')
-def index():
-    return render_template('index.html')  # Or serve React entrypoint
-```
-
----
-
-## Login Page
-
-```python
-@app.route('/login')
-def login():
-    return render_template('index.html')  # React handles /login route
-```
+## 🔐 Auth Routes
+| Page    | URL Path  | Description                  |
+|---------|-----------|------------------------------|
+| Signup  | `/signup` | New user registration form   |
+| Login   | `/login`  | Login form                   |
+| Logout  | N/A       | Handled in app (logout action and redirect)
 
 ---
 
-## Signup Page
-
-```python
-@app.route('/signup')
-def signup():
-    return render_template('index.html')
-```
+## 🏠 Home / Discover
+| Page         | URL Path | Description                         |
+|--------------|----------|-------------------------------------|
+| Home / Feed  | `/`      | Homepage feed showing all pins      |
+| Explore Pins | `/pins`  | View all pins (with optional filters)
 
 ---
 
-## Single Pin View
-
-```python
-@app.route('/pins/<int:pin_id>')
-def show_pin(pin_id):
-    return render_template('index.html')
-```
-
----
-
-## Create Pin Page
-
-```python
-@app.route('/create-pin')
-def create_pin():
-    return render_template('index.html')
-```
+## 📌 Pins
+| Page        | URL Path            | Description                               |
+|-------------|---------------------|-------------------------------------------|
+| Pin Detail  | `/pins/:pinId`      | View a single pin with comments/details   |
+| Create Pin  | `/pins/new`         | Form to upload a new pin                  |
+| Edit Pin    | `/pins/:pinId/edit` | Form to edit an existing pin              |
 
 ---
 
-## Edit Pin Page
-
-```python
-@app.route('/pins/<int:pin_id>/edit')
-def edit_pin(pin_id):
-    return render_template('index.html')
-```
-
----
-
-## All Boards Page
-
-```python
-@app.route('/boards')
-def all_boards():
-    return render_template('index.html')
-```
+## 📋 Boards
+| Page         | URL Path                 | Description                                |
+|--------------|--------------------------|--------------------------------------------|
+| User Boards  | `/users/:userId/boards`  | List all boards for a specific user        |
+| Create Board | `/boards/new`            | Form to create a new board                 |
+| View Board   | `/boards/:boardId`       | View pins inside a specific board          |
+| Edit Board   | `/boards/:boardId/edit`  | Edit a board's title or description        |
 
 ---
 
-## Single Board View
-
-```python
-@app.route('/boards/<int:board_id>')
-def show_board(board_id):
-    return render_template('index.html')
-```
+## 💬 Comments
+- Comments are nested within the **Pin Detail** route (`/pins/:pinId`)
+- Forms for creating, editing, and deleting comments are rendered on that page
 
 ---
 
-## Create Board Page
-
-```python
-@app.route('/create-board')
-def create_board():
-    return render_template('index.html')
-```
+## ⭐ Favorites
+| Page              | URL Path                  | Description                      |
+|-------------------|---------------------------|----------------------------------|
+| My Favorites      | `/users/:userId/favorites`| View all pins favorited by user  |
 
 ---
 
-## Favorites Page
-
-```python
-@app.route('/favorites')
-def favorites():
-    return render_template('index.html')
-```
+## 👤 User Profiles
+| Page              | URL Path             | Description                              |
+|-------------------|----------------------|------------------------------------------|
+| My Profile        | `/profile`           | Show current user's pins and boards      |
+| Other User        | `/users/:userId`     | View another user's public profile       |
 
 ---
 
-## User Profile Page
-
-```python
-@app.route('/profile/<int:user_id>')
-def user_profile(user_id):
-    return render_template('index.html')
-```
-
-
+## 🧭 Optional
+| Feature          | URL Path          | Description                            |
+|------------------|-------------------|----------------------------------------|
+| Search Results   | `/search?q=term`  | Show pins, boards, or users by keyword |
+| 404 Not Found    | `*`               | Catch-all for unknown routes           |
