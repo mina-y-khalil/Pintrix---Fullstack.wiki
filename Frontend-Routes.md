@@ -54,10 +54,3 @@
 | My Profile        | `/profile`           | Show current user's pins and boards      |
 | Other User        | `/users/:userId`     | View another user's public profile       |
 
----
-
-## 🧭 Optional
-| Feature          | URL Path          | Description                            |
-|------------------|-------------------|----------------------------------------|
-| Search Results   | `/search?q=term`  | Show pins, boards, or users by keyword |
-| 404 Not Found    | `*`               | Catch-all for unknown routes           |
