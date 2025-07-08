@@ -3,6 +3,7 @@
 ---
 
 📌 Pin Features – User Stories
+
 1.1 View All Pins in Grid Layout
 User Story: I want to see all posted Pins in a responsive grid layout so I can browse content easily.
 
