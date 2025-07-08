@@ -1,4 +1,3 @@
-# Frontend Routes – Pintrix.com
 
 ## 🔐 Auth Routes
 | Page    | URL Path  | Description                  |
