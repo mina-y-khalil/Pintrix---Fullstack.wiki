@@ -85,26 +85,3 @@ Below is the DB Diagram for the **Pintrix** project, outlining all core tables a
 | pin_id       | integer    | not null, foreign key → pins          |
 | created_at   | timestamp  | not null, defaults to now             |
 | updated_at   | timestamp  | not null, auto-updated                |
-
----
-
-### `labels`
-
-| column name | data type | details                   |
-|--------------|------------|---------------------------|
-| id           | integer    | primary key                |
-| name         | varchar    | not null                   |
-| created_at   | timestamp  | not null, defaults to now  |
-| updated_at   | timestamp  | not null, auto-updated     |
-
----
-
-### `pin_labels` *(join table)*
-
-| column name | data type | details                               |
-|--------------|------------|---------------------------------------|
-| id           | integer    | not null, primary key                 |
-| pin_id       | integer    | not null, foreign key → pins          |
-| label_id     | integer    | not null, foreign key → labels        |
-| created_at   | timestamp  | not null, defaults to now             |
-| updated_at   | timestamp  | not null, auto-updated                |
