@@ -30,8 +30,7 @@
 
 ### Demo users
 - [ ] Demo users should be able to logon without creating an account.
-- [ ] Demo user logs in and should have access to all of the apps features.
-- [ ] Demo user data should reset or remain isolated to prevent permanent changes.  
+- [ ] Demo user logs in and should have access to all of the apps features. 
 - [ ] Demo users login button should show on login page.
 
 
