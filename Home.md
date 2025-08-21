@@ -35,3 +35,66 @@ Visual organizational board listing tasks into columns representing different st
 
 ## [Deployment through Render.com](Deployment-through-Render)
 Deployment instructions.
+
+## 📸 Application Screenshots  
+
+### Home Page  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/01-home-page.png" alt="Home Page" />
+</p>
+
+### Login Page  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/02-login-page.png" alt="Login Page" />
+</p>
+
+### Signup Page  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/03-signup-page.png" alt="Signup Page" />
+</p>
+
+### Home Page (After Login)  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/04-home-page-after-login.png" alt="Home Page After Login" />
+</p>
+
+### Favorites  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/05-Favorites.png" alt="Favorites" />
+</p>
+
+### Manage Pins  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/06-Manage-pins.png" alt="Manage Pins" />
+</p>
+
+### Create New Pin  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/07-Create-new-pin.png" alt="Create New Pin" />
+</p>
+
+### Create Boards  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/08-Create-boards.png" alt="Create Boards" />
+</p>
+
+### Boards List  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/09-Boards-list.png" alt="Boards List" />
+</p>
+
+### Pin Details Page  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/10-Pin-details-page.png" alt="Pin Details Page" />
+</p>
+
+### Add a Comment (Open Modal)  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/11-Add-a-comment-open-model.png" alt="Add a Comment Modal" />
+</p>
+
+### Delete Confirmation (Modal)  
+<p align="center">
+  <img src="https://redeem-innovations.com/wp-content/uploads/2025/08/12-delete-confirmation-model.png" alt="Delete Confirmation Modal" />
+</p>
+
