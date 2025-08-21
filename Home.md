@@ -32,3 +32,6 @@ The Redux state shape defines the structure of Pintrix's data in a single, centr
 
 ## [Kanban / Scrum Board](https://github.com/users/mina-y-khalil/projects/2)
 Visual organizational board listing tasks into columns representing different stages of a workflow
+
+## [Deployment through Render.com](Deployment-through-Render)
+Deployment instructions.
